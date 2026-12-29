@@ -8,3 +8,4 @@
 /tests/smoke.conf.php
 /vendor/
 /.idea
+/.devcontainer
